@@ -1,0 +1,127 @@
+h1{
+
+    font-size: 50px;
+}
+
+#count {
+
+    font-size: 40px;
+    font-weight: bold;
+    width: 100px;
+    margin: 10px;
+    border: 4px solid black;
+}
+
+#container {
+
+    text-align: center;
+    margin-top: 40px;
+    border: 6px solid black;
+    padding: 6px;
+    width: 500px;
+    /* display-style:column; */
+    align-items: center;
+    display: flex;
+    border-style: dashed;
+    height: 320;
+    gap: 10px;
+  border-radius: 50px;
+    /* justify-content: center; */
+    flex-direction: column;
+    /* display: inline-block; */
+    /* text-align: center; */
+}
+body{
+  display: flex;
+  justify-content: center;   /* left-right center */
+  align-items: center;       /* up-down center */
+  /* height: 100vh; */
+}
+
+#inc {
+    margin: 10px;
+    padding: 10px ;
+    font-size: 30px;
+    width: 170px;
+    cursor: pointer;
+    font-style: italic;
+    font-weight: bold;
+    color: yellow;
+    height: 60px;
+    background-color: black;
+border: 4px solid red;
+}
+#dec {
+    /* margin: 10px; */
+    padding: 10px ;
+    font-size: 30px;
+    cursor: pointer;
+    font-style: italic;
+    height: 60px;
+    font-weight: bold;
+    color: yellow;
+    width: 170px;
+    background-color: black;
+border: 4px solid red;
+
+}
+#res {
+    /* margin-top: 20px; */
+    padding: 10px , 20px ;
+    font-size: 20px;
+    cursor: pointer;
+    font-style: italic;
+    font-weight: bold;
+    color: black;
+    /* background-color: a; */
+    border: 4px solid blue;
+}
+#container2 {
+    /* gap: 100px; */
+    text-align: center;
+    margin-top: 40px;
+    border: 6px solid black;
+    padding: 6px;
+    width: 500px;
+    /* display-style:column; */
+    align-items: center;
+    display: flex;
+    border-style: dashed;
+    height: 150;
+    gap: 10px;
+  border-radius: 50px;
+    /* justify-content: center; */
+    flex-direction: column;
+    /* display: inline-block; */
+    /* text-align: center; */
+}
+#eye {
+    position: absolute;
+    /* right: 10px; */
+    left: 1140px;
+    bottom: 390px;
+    /* top: 10px; */
+    position: fixed;
+    cursor: pointer;
+}
+#username {
+    font-size: 20px;
+    /* padding: 10px; */
+    /* width: 300px; */
+    border: 4px solid rgb(68, 57, 57);
+    /* border-radius: 10px; */
+}
+h2{
+    font-size: 40px;
+}
+#password {
+    font-size: 20px;
+    /* padding: 10px; */
+    /* width: 300px; */
+    border: 4px solid rgb(40, 37, 37);
+    /* border-radius: 10px; */
+}
+/* #login {
+    font-size: 22px;
+    /* text-align: ; */
+} */
